@@ -1,0 +1,8 @@
+name: "Ghidra 12.2 e Temurin 25"
+description: 'Prepara e verifica Ghidra 12.2 e Temurin 25 sul runner Linux x86-64.'
+runs:
+  using: composite
+  steps:
+    - name: Prepara Ghidra
+      shell: bash
+      run: bash "$GITHUB_ACTION_PATH/install.sh"

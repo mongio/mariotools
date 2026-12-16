@@ -1,0 +1,8 @@
+name: "JieLi pi32v2 e componenti AC79 per FM-1"
+description: 'Prepara e verifica JieLi pi32v2 e componenti AC79 per FM-1 sul runner Linux x86-64.'
+runs:
+  using: composite
+  steps:
+    - name: Prepara JieLi
+      shell: bash
+      run: bash "$GITHUB_ACTION_PATH/install.sh"
